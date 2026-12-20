@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=eXoDOS Launcher
+GenericName=DOS Game Library
+Comment=Browse your local DOS games and launch them with DOSBox
+Exec=exodos-launcher
+Icon=exodos-launcher
+Terminal=false
+Categories=Game;Emulator;
+StartupNotify=true
+StartupWMClass=io.github.kingbonj.ExoDOSLauncher

@@ -1,0 +1,602 @@
+[
+  {
+    "rank": 1,
+    "title": "Sid Meier’s Civilization",
+    "year": 1991,
+    "id": "SMCivili"
+  },
+  {
+    "rank": 2,
+    "title": "Doom",
+    "year": 1995,
+    "id": "DOOM"
+  },
+  {
+    "rank": 3,
+    "title": "WarCraft II: Tides of Darkness",
+    "year": 1995,
+    "id": "WarcrafD"
+  },
+  {
+    "rank": 4,
+    "title": "Oregon Trail game",
+    "year": 1990,
+    "id": "oregont"
+  },
+  {
+    "rank": 5,
+    "title": "Mario Teaches Typing",
+    "year": 1992,
+    "id": "MarioTea"
+  },
+  {
+    "rank": 6,
+    "title": "Heroes of Might and Magic 2",
+    "year": 1996,
+    "id": "heromm2d"
+  },
+  {
+    "rank": 7,
+    "title": "Panzer General",
+    "year": 1994,
+    "id": "PanzerGe"
+  },
+  {
+    "rank": 8,
+    "title": "Wolfenstein 3D",
+    "year": 1992,
+    "id": "Wolf3D"
+  },
+  {
+    "rank": 9,
+    "title": "Risk",
+    "year": 1986,
+    "id": "Risk86"
+  },
+  {
+    "rank": 10,
+    "title": "Worms",
+    "year": 1995,
+    "id": "WormsRe"
+  },
+  {
+    "rank": 11,
+    "title": "Grand Theft Auto",
+    "year": 1997,
+    "id": "GTA"
+  },
+  {
+    "rank": 12,
+    "title": "SimCity 2000",
+    "year": 1994,
+    "id": "SimCity2"
+  },
+  {
+    "rank": 13,
+    "title": "Heroes of Might and Magic II: Gold",
+    "year": 1998,
+    "id": "heromm2d"
+  },
+  {
+    "rank": 14,
+    "title": "SimTower",
+    "year": 1995,
+    "id": null
+  },
+  {
+    "rank": 15,
+    "title": "Snood",
+    "year": 1999,
+    "id": "Snood99"
+  },
+  {
+    "rank": 16,
+    "title": "Warcraft II: Beyond the Dark Portal",
+    "year": 1996,
+    "id": "WarcrafD"
+  },
+  {
+    "rank": 17,
+    "title": "The Need for Speed",
+    "year": 1995,
+    "id": "TNFS"
+  },
+  {
+    "rank": 18,
+    "title": "Sid Meier’s Colonization",
+    "year": 1995,
+    "id": "SMColoni"
+  },
+  {
+    "rank": 19,
+    "title": "Prince of Persia",
+    "year": 1990,
+    "id": "Ppersia"
+  },
+  {
+    "rank": 20,
+    "title": "Command & Conquer: Red Alert",
+    "year": 1996,
+    "id": "comconra"
+  },
+  {
+    "rank": 21,
+    "title": "Theme Hospital",
+    "year": 1997,
+    "id": "ThemHosp"
+  },
+  {
+    "rank": 22,
+    "title": "Lemmings",
+    "year": 1991,
+    "id": "lemmings"
+  },
+  {
+    "rank": 23,
+    "title": "Doom II: Hell On Earth",
+    "year": 1994,
+    "id": "DOOMII"
+  },
+  {
+    "rank": 24,
+    "title": "Stratego",
+    "year": 1990,
+    "id": "Stratego"
+  },
+  {
+    "rank": 25,
+    "title": "SimCity",
+    "year": 1989,
+    "id": "SimCity"
+  },
+  {
+    "rank": 26,
+    "title": "Master of Orion II: Battle at Antares",
+    "year": 1996,
+    "id": "mastori2"
+  },
+  {
+    "rank": 27,
+    "title": "Heroes of Might and Magic",
+    "year": 1995,
+    "id": "heromm"
+  },
+  {
+    "rank": 28,
+    "title": "Fallout",
+    "year": 1997,
+    "id": "fallout1"
+  },
+  {
+    "rank": 29,
+    "title": "WarCraft: Orcs & Humans",
+    "year": 1994,
+    "id": "WarCraft"
+  },
+  {
+    "rank": 30,
+    "title": "Oregon Trail II",
+    "year": 1995,
+    "id": null
+  },
+  {
+    "rank": 31,
+    "title": "Lords of the Realm II",
+    "year": 1996,
+    "id": "lordorm2"
+  },
+  {
+    "rank": 32,
+    "title": "The Ultimate DOOM",
+    "year": 1995,
+    "id": "UltDoom"
+  },
+  {
+    "rank": 33,
+    "title": "Duke Nukem 3D",
+    "year": 1996,
+    "id": "Duke3D"
+  },
+  {
+    "rank": 34,
+    "title": "Sensible World of Soccer",
+    "year": 1994,
+    "id": "SensWoS"
+  },
+  {
+    "rank": 35,
+    "title": "Master of Orion",
+    "year": 1993,
+    "id": "mastori"
+  },
+  {
+    "rank": 36,
+    "title": "Zork I: The Great Underground Empire",
+    "year": 1980,
+    "id": "zork1"
+  },
+  {
+    "rank": 37,
+    "title": "The Secret of Monkey Island",
+    "year": 1990,
+    "id": "mi1"
+  },
+  {
+    "rank": 38,
+    "title": "The Settlers II Gold Edition",
+    "year": 1997,
+    "id": "Settlr2G"
+  },
+  {
+    "rank": 39,
+    "title": "Command & Conquer",
+    "year": 1995,
+    "id": "comcon"
+  },
+  {
+    "rank": 40,
+    "title": "The Settlers",
+    "year": 1995,
+    "id": "SerfCity"
+  },
+  {
+    "rank": 41,
+    "title": "Z: The Game",
+    "year": 1996,
+    "id": "Z1996"
+  },
+  {
+    "rank": 42,
+    "title": "Mortal Kombat",
+    "year": 1993,
+    "id": "MK"
+  },
+  {
+    "rank": 43,
+    "title": "Settlers of Catan",
+    "year": 1998,
+    "id": "SetCatan"
+  },
+  {
+    "rank": 44,
+    "title": "Heroes of Might and Magic II: The Price of Loyalty",
+    "year": 1997,
+    "id": "heromm2d"
+  },
+  {
+    "rank": 45,
+    "title": "Mavis Beacon Teaches Typing!",
+    "year": 1987,
+    "id": "MavisBea"
+  },
+  {
+    "rank": 46,
+    "title": "Battle Chess",
+    "year": 1988,
+    "id": "bchess"
+  },
+  {
+    "rank": 47,
+    "title": "Mario’s Game Gallery",
+    "year": 1995,
+    "id": "mariosgg"
+  },
+  {
+    "rank": 48,
+    "title": "Family Feud",
+    "year": 1987,
+    "id": "famifeud"
+  },
+  {
+    "rank": 49,
+    "title": "Championship Manager: Season 97/98",
+    "year": 1997,
+    "id": "chmpmn97"
+  },
+  {
+    "rank": 50,
+    "title": "Commander Keen 1: Marooned on Mars",
+    "year": 1990,
+    "id": "CKeen1"
+  },
+  {
+    "rank": 51,
+    "title": "Scorched Earth",
+    "year": 1991,
+    "id": "Scorched"
+  },
+  {
+    "rank": 52,
+    "title": "Jones in the Fast Lane",
+    "year": 1991,
+    "id": "jonefast"
+  },
+  {
+    "rank": 53,
+    "title": "The Incredible Machine",
+    "year": 1993,
+    "id": "TIncM1"
+  },
+  {
+    "rank": 54,
+    "title": "SimCity Classic",
+    "year": 1992,
+    "id": "SimCityC"
+  },
+  {
+    "rank": 55,
+    "title": "Where in the World is Carmen Sandiego? (Deluxe)",
+    "year": 1992,
+    "id": "wwcscd"
+  },
+  {
+    "rank": 56,
+    "title": "Theme Park",
+    "year": 1994,
+    "id": "ThemPark"
+  },
+  {
+    "rank": 57,
+    "title": "Quake",
+    "year": 1996,
+    "id": "Quake"
+  },
+  {
+    "rank": 58,
+    "title": "The Lost Vikings",
+    "year": 1993,
+    "id": "TheLostV"
+  },
+  {
+    "rank": 59,
+    "title": "Dungeon Keeper",
+    "year": 1997,
+    "id": "dungkeep"
+  },
+  {
+    "rank": 60,
+    "title": "The Lion King",
+    "year": 1994,
+    "id": "TheLionK"
+  },
+  {
+    "rank": 61,
+    "title": "Sensible World of Soccer ’96/’97",
+    "year": 1996,
+    "id": "SensiWs9"
+  },
+  {
+    "rank": 62,
+    "title": "Master Of Magic Enhanced",
+    "year": 1994,
+    "id": "mastmagi"
+  },
+  {
+    "rank": 63,
+    "title": "Rayman",
+    "year": 1995,
+    "id": "Rayman"
+  },
+  {
+    "rank": 64,
+    "title": "X-COM: UFO Defense",
+    "year": 1994,
+    "id": "XCOMUF"
+  },
+  {
+    "rank": 65,
+    "title": "Tomb Raider",
+    "year": 1996,
+    "id": "TombRaiG"
+  },
+  {
+    "rank": 66,
+    "title": "Warlords II Deluxe",
+    "year": 1995,
+    "id": "Warlrd2D"
+  },
+  {
+    "rank": 67,
+    "title": "Bandit Kings of Ancient China",
+    "year": 1989,
+    "id": "bandking"
+  },
+  {
+    "rank": 68,
+    "title": "Dune",
+    "year": 1992,
+    "id": "dune"
+  },
+  {
+    "rank": 69,
+    "title": "Final Doom – TNT: Evilution",
+    "year": 1996,
+    "id": "FinalDOO"
+  },
+  {
+    "rank": 70,
+    "title": "Sid Meier’s Railroad Tycoon",
+    "year": 1990,
+    "id": "SMRailT"
+  },
+  {
+    "rank": 71,
+    "title": "Sim Farm",
+    "year": 1993,
+    "id": "SimFarm"
+  },
+  {
+    "rank": 72,
+    "title": "Jazz Jackrabbit",
+    "year": 1994,
+    "id": "JazzJack"
+  },
+  {
+    "rank": 73,
+    "title": "Pool of Radiance",
+    "year": 1988,
+    "id": "poolrad"
+  },
+  {
+    "rank": 74,
+    "title": "GTA: London 69",
+    "year": 1999,
+    "id": "GTA"
+  },
+  {
+    "rank": 75,
+    "title": "Volfied",
+    "year": 1991,
+    "id": "Volfied"
+  },
+  {
+    "rank": 76,
+    "title": "Warlords",
+    "year": 1990,
+    "id": "Warlords"
+  },
+  {
+    "rank": 77,
+    "title": "King’s Quest VII: The Princeless Bride",
+    "year": 1994,
+    "id": "KQ7"
+  },
+  {
+    "rank": 78,
+    "title": "Number Munchers",
+    "year": 1986,
+    "id": "NumbMunc"
+  },
+  {
+    "rank": 79,
+    "title": "Final Doom – Plutonia Experiment",
+    "year": 1996,
+    "id": "FinalDOO"
+  },
+  {
+    "rank": 80,
+    "title": "Empire Deluxe",
+    "year": 1993,
+    "id": "empidlx"
+  },
+  {
+    "rank": 81,
+    "title": "Princess Maker 2",
+    "year": 1993,
+    "id": "PrinMak2"
+  },
+  {
+    "rank": 82,
+    "title": "Hugo",
+    "year": 1996,
+    "id": "Hugo"
+  },
+  {
+    "rank": 83,
+    "title": "Jeopardy!",
+    "year": 1987,
+    "id": "jeopardy"
+  },
+  {
+    "rank": 84,
+    "title": "Dr. Sbaitso",
+    "year": 1991,
+    "id": "DrSbaits"
+  },
+  {
+    "rank": 85,
+    "title": "SimAnt – The Electronic Ant Colony",
+    "year": 1991,
+    "id": "simant"
+  },
+  {
+    "rank": 86,
+    "title": "Deluxe Trivial Pursuit",
+    "year": 1992,
+    "id": "dlxtrivp"
+  },
+  {
+    "rank": 87,
+    "title": "Rogue",
+    "year": 1984,
+    "id": "rogue"
+  },
+  {
+    "rank": 88,
+    "title": "Caesar II",
+    "year": 1995,
+    "id": "caesar2"
+  },
+  {
+    "rank": 89,
+    "title": "Defender of the Crown",
+    "year": 1987,
+    "id": "defcrown"
+  },
+  {
+    "rank": 90,
+    "title": "Cannon Fodder",
+    "year": 1994,
+    "id": "cannfod"
+  },
+  {
+    "rank": 91,
+    "title": "Discworld",
+    "year": 1995,
+    "id": "dw1"
+  },
+  {
+    "rank": 92,
+    "title": "Dune II: The Building of a Dynasty",
+    "year": 1992,
+    "id": "dune2"
+  },
+  {
+    "rank": 93,
+    "title": "Championship Manager 2",
+    "year": 1995,
+    "id": "champmn2"
+  },
+  {
+    "rank": 94,
+    "title": "Street Rod",
+    "year": 1989,
+    "id": "StrtRods"
+  },
+  {
+    "rank": 95,
+    "title": "Street Fighter II",
+    "year": 1993,
+    "id": "SF2"
+  },
+  {
+    "rank": 96,
+    "title": "Dragon’s Lair",
+    "year": 1993,
+    "id": "Dlair93"
+  },
+  {
+    "rank": 97,
+    "title": "Sid Meier’s Civilization (Win 3.x)",
+    "year": 1993,
+    "id": null
+  },
+  {
+    "rank": 98,
+    "title": "Super Solvers: Gizmos & Gadgets!",
+    "year": 1993,
+    "id": "SSGG"
+  },
+  {
+    "rank": 99,
+    "title": "Populous",
+    "year": 1989,
+    "id": "Populous"
+  },
+  {
+    "rank": 100,
+    "title": "Heretic",
+    "year": 1994,
+    "id": "Heretic"
+  }
+]
